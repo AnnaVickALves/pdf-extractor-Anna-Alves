@@ -1,0 +1,18 @@
+# Extrator de Texto PDF 🛠️
+
+Este projeto extrai texto de arquivos PDF de forma modular e eficiente.
+
+## 🚀 Como usar
+
+1. Instale as dependências:
+   ```bash
+    py -m pip install -r requirements.txt
+
+2. Extrair todas as páginas:
+    python src/main.py --input arquivo.pdf
+
+3. Extrair páginas específicas:
+    python src/main.py --input arquivo.pdf --pages 1-3,5
+
+4. Salvar o resultado em um arquivo .txt:
+    python src/main.py --input arquivo.pdf --output resultado.txt
